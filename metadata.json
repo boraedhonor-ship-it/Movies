@@ -1,0 +1,6 @@
+{
+  "name": "CineSearch - Movie Stream Engine",
+  "description": "Movie search engine and embedded video player that searches web sources for direct streaming links and plays videos directly in-app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
